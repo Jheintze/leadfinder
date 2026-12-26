@@ -1,8 +1,5 @@
+
 {
-  "crons": [
-    {
-      "path": "/api/automation/cron",
-      "schedule": "0 6 * * *"
-    }
-  ]
+  "_comment": "PAUSED - Original schedule: 0 6 * * * | Path: /api/automation/cron",
+  "crons": []
 }
